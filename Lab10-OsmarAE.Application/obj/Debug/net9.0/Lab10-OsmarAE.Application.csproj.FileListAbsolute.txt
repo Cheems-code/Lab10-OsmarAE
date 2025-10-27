@@ -1,0 +1,15 @@
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\bin\Debug\net9.0\Lab10-OsmarAE.Application.deps.json
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\bin\Debug\net9.0\Lab10-OsmarAE.Application.dll
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\bin\Debug\net9.0\Lab10-OsmarAE.Application.pdb
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\bin\Debug\net9.0\Lab10-OsmarAE.Domain.dll
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\bin\Debug\net9.0\Lab10-OsmarAE.Domain.pdb
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-OsmarAE.Application.csproj.AssemblyReference.cache
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-OsmarAE.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-OsmarAE.Application.AssemblyInfoInputs.cache
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-OsmarAE.Application.AssemblyInfo.cs
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-OsmarAE.Application.csproj.CoreCompileInputs.cache
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-Os.894C5D83.Up2Date
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-OsmarAE.Application.dll
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\refint\Lab10-OsmarAE.Application.dll
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\Lab10-OsmarAE.Application.pdb
+C:\Users\wilfr\RiderProjects\Lab10-OsmarAE\Lab10-OsmarAE.Application\obj\Debug\net9.0\ref\Lab10-OsmarAE.Application.dll
